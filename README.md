@@ -19,6 +19,7 @@ anywhere from consumer hardware to air-gapped environments.
 
 ### Technical Reports
 
+- **[Expert-pruning Qwen4-35B-A3B for 10–16 GB GPUs and a 24 GB Mac: method and measurements](https://huggingface.co/spaces/barozp/Qwen4-35B-A3B-Expert-Pruning-Writeup)** (2026) · [DOI](https://doi.org/10.5281/zenodo.24974364)
 - **[Speculation or Substance? Rethinking How LLMs Get Faster](https://github.com/ozp3/speculative-decoding-vs-mtp)** (2026) · [DOI](https://doi.org/10.5281/zenodo.21504354)
 - **[Can We Trust Open-Weight Large Language Models?](https://github.com/ozp3/open-weight-llm-trust-boundary)** (2026) · [DOI](https://doi.org/10.5281/zenodo.21430999)
 
